@@ -1,0 +1,712 @@
+{
+ "hdri_dir": "data/groupslide3d/hdri",
+ "common": {
+  "edits": "gold,blue,aged,moss",
+  "strengths": "0,0.25,0.5,0.75,1",
+  "nviews": 3,
+  "samples": 64,
+  "res": 512
+ },
+ "groups": [
+  {
+   "obj": "UGG_Classic_Tall_Womens_Boots_Grey_7",
+   "kind": "gso",
+   "hdri": "artist_workshop_1k.hdr",
+   "seed": 1000,
+   "roughness": 0.43
+  },
+  {
+   "obj": "TERREX_FAST_R",
+   "kind": "gso",
+   "hdri": "autoshop_01_1k.hdr",
+   "seed": 1001,
+   "roughness": 0.39
+  },
+  {
+   "obj": "Office_Depot_HP_61Tricolor_Ink_Cartridge",
+   "kind": "gso",
+   "hdri": "autumn_park_1k.hdr",
+   "seed": 1002,
+   "roughness": 0.51
+  },
+  {
+   "obj": "Marc_Anthony_True_Professional_Oil_of_Morocco_Argan_Oil_Treatment",
+   "kind": "gso",
+   "hdri": "buikslotermeerplein_1k.hdr",
+   "seed": 1003,
+   "roughness": 0.37
+  },
+  {
+   "obj": "Poppin_File_Sorter_White",
+   "kind": "gso",
+   "hdri": "canary_wharf_1k.hdr",
+   "seed": 1004,
+   "roughness": 0.48
+  },
+  {
+   "obj": "Room_Essentials_Dish_Drainer_Collapsible_White",
+   "kind": "gso",
+   "hdri": "cannon_1k.hdr",
+   "seed": 1005,
+   "roughness": 0.44
+  },
+  {
+   "obj": "Kingston_DT4000MR_G2_Management_Ready_USB_64GB",
+   "kind": "gso",
+   "hdri": "comfy_cafe_1k.hdr",
+   "seed": 1006,
+   "roughness": 0.36
+  },
+  {
+   "obj": "Asus_Sabertooth_Z97_MARK_1_Motherboard_ATX_LGA1150_Socket",
+   "kind": "gso",
+   "hdri": "hotel_room_1k.hdr",
+   "seed": 1007,
+   "roughness": 0.48
+  },
+  {
+   "obj": "D_ROSE_773_II_Kqclsph05pE",
+   "kind": "gso",
+   "hdri": "lebombo_1k.hdr",
+   "seed": 1008,
+   "roughness": 0.36
+  },
+  {
+   "obj": "Mens_Largo_Slip_On_in_Taupe_gooyS417q4R",
+   "kind": "gso",
+   "hdri": "meadow_2_1k.hdr",
+   "seed": 1009,
+   "roughness": 0.46
+  },
+  {
+   "obj": "Mens_Billfish_Slip_On_in_Coffee_e8bPKE9Lfgo",
+   "kind": "gso",
+   "hdri": "reading_room_1k.hdr",
+   "seed": 1010,
+   "roughness": 0.37
+  },
+  {
+   "obj": "Schleich_Allosaurus",
+   "kind": "gso",
+   "hdri": "wide_street_01_1k.hdr",
+   "seed": 1011,
+   "roughness": 0.37
+  },
+  {
+   "obj": "F10_TRX_FG_ssscuo9tGxb",
+   "kind": "gso",
+   "hdri": "artist_workshop_1k.hdr",
+   "seed": 1012,
+   "roughness": 0.46
+  },
+  {
+   "obj": "Melissa_Doug_Chunky_Puzzle_Vehicles",
+   "kind": "gso",
+   "hdri": "autoshop_01_1k.hdr",
+   "seed": 1013,
+   "roughness": 0.56
+  },
+  {
+   "obj": "Progressive_Rubber_Spatulas_3_count",
+   "kind": "gso",
+   "hdri": "autumn_park_1k.hdr",
+   "seed": 1014,
+   "roughness": 0.38
+  },
+  {
+   "obj": "Cream_Tieks_Italian_Leather_Ballet_Flats",
+   "kind": "gso",
+   "hdri": "buikslotermeerplein_1k.hdr",
+   "seed": 1015,
+   "roughness": 0.41
+  },
+  {
+   "obj": "STACKING_BEAR_V04KKgGBn2A",
+   "kind": "gso",
+   "hdri": "canary_wharf_1k.hdr",
+   "seed": 1016,
+   "roughness": 0.51
+  },
+  {
+   "obj": "Saccharomyces_Boulardii_MOS_Value_Size",
+   "kind": "gso",
+   "hdri": "cannon_1k.hdr",
+   "seed": 1017,
+   "roughness": 0.59
+  },
+  {
+   "obj": "QAbsorb_CoQ10",
+   "kind": "gso",
+   "hdri": "comfy_cafe_1k.hdr",
+   "seed": 1018,
+   "roughness": 0.49
+  },
+  {
+   "obj": "Toys_R_Us_Treat_Dispenser_Smart_Puzzle_Foobler",
+   "kind": "gso",
+   "hdri": "hotel_room_1k.hdr",
+   "seed": 1019,
+   "roughness": 0.45
+  },
+  {
+   "obj": "Perricone_MD_The_Power_Treatments",
+   "kind": "gso",
+   "hdri": "lebombo_1k.hdr",
+   "seed": 1020,
+   "roughness": 0.59
+  },
+  {
+   "obj": "Timberland_Mens_Classic_2Eye_Boat_Shoe",
+   "kind": "gso",
+   "hdri": "meadow_2_1k.hdr",
+   "seed": 1021,
+   "roughness": 0.36
+  },
+  {
+   "obj": "Pepsi_Cola_Wild_Cherry_Diet_12_12_fl_oz_355_ml_cans_144_fl_oz_426_lt",
+   "kind": "gso",
+   "hdri": "reading_room_1k.hdr",
+   "seed": 1022,
+   "roughness": 0.56
+  },
+  {
+   "obj": "CONE_SORTING_kg5fbARBwts",
+   "kind": "gso",
+   "hdri": "wide_street_01_1k.hdr",
+   "seed": 1023,
+   "roughness": 0.42
+  },
+  {
+   "obj": "Perricone_MD_The_Cold_Plasma_Face_Eyes_Duo",
+   "kind": "gso",
+   "hdri": "artist_workshop_1k.hdr",
+   "seed": 1024,
+   "roughness": 0.39
+  },
+  {
+   "obj": "DPC_tropical_Trends_Hat",
+   "kind": "gso",
+   "hdri": "autoshop_01_1k.hdr",
+   "seed": 1025,
+   "roughness": 0.38
+  },
+  {
+   "obj": "Ortho_Forward_Facing_QCaor9ImJ2G",
+   "kind": "gso",
+   "hdri": "autumn_park_1k.hdr",
+   "seed": 1026,
+   "roughness": 0.43
+  },
+  {
+   "obj": "Kotex_U_Barely_There_Liners_Thin_60_count",
+   "kind": "gso",
+   "hdri": "buikslotermeerplein_1k.hdr",
+   "seed": 1027,
+   "roughness": 0.55
+  },
+  {
+   "obj": "Tag_Dishtowel_Dobby_Stripe_Blue_18_x_26",
+   "kind": "gso",
+   "hdri": "canary_wharf_1k.hdr",
+   "seed": 1028,
+   "roughness": 0.4
+  },
+  {
+   "obj": "GRANDMOTHER",
+   "kind": "gso",
+   "hdri": "cannon_1k.hdr",
+   "seed": 1029,
+   "roughness": 0.5
+  },
+  {
+   "obj": "Timberland_Womens_Earthkeepers_Classic_Unlined_Boat_Shoe",
+   "kind": "gso",
+   "hdri": "comfy_cafe_1k.hdr",
+   "seed": 1030,
+   "roughness": 0.51
+  },
+  {
+   "obj": "LEGO_Star_Wars_Advent_Calendar",
+   "kind": "gso",
+   "hdri": "hotel_room_1k.hdr",
+   "seed": 1031,
+   "roughness": 0.44
+  },
+  {
+   "obj": "Office_Depot_HP_950XL_Ink_Cartridge_Black_CN045AN",
+   "kind": "gso",
+   "hdri": "lebombo_1k.hdr",
+   "seed": 1032,
+   "roughness": 0.49
+  },
+  {
+   "obj": "Olive_Kids_Birdie_Lunch_Box",
+   "kind": "gso",
+   "hdri": "meadow_2_1k.hdr",
+   "seed": 1033,
+   "roughness": 0.37
+  },
+  {
+   "obj": "Perricone_MD_Vitamin_C_Ester_Serum",
+   "kind": "gso",
+   "hdri": "reading_room_1k.hdr",
+   "seed": 1034,
+   "roughness": 0.36
+  },
+  {
+   "obj": "Olive_Kids_Game_On_Munch_n_Lunch",
+   "kind": "gso",
+   "hdri": "wide_street_01_1k.hdr",
+   "seed": 1035,
+   "roughness": 0.4
+  },
+  {
+   "obj": "Twinlab_100_Whey_Protein_Fuel_Chocolate",
+   "kind": "gso",
+   "hdri": "artist_workshop_1k.hdr",
+   "seed": 1036,
+   "roughness": 0.52
+  },
+  {
+   "obj": "Chelsea_lo_fl_rdheel_nQ0LPNF1oMw",
+   "kind": "gso",
+   "hdri": "autoshop_01_1k.hdr",
+   "seed": 1037,
+   "roughness": 0.46
+  },
+  {
+   "obj": "Perricone_MD_No_Lipstick_Lipstick",
+   "kind": "gso",
+   "hdri": "autumn_park_1k.hdr",
+   "seed": 1038,
+   "roughness": 0.43
+  },
+  {
+   "obj": "UGG_Classic_Tall_Womens_Boots_Chestnut_7",
+   "kind": "gso",
+   "hdri": "buikslotermeerplein_1k.hdr",
+   "seed": 1039,
+   "roughness": 0.5
+  },
+  {
+   "obj": "SUPERSTAR_CLR",
+   "kind": "gso",
+   "hdri": "canary_wharf_1k.hdr",
+   "seed": 1040,
+   "roughness": 0.46
+  },
+  {
+   "obj": "HAMMER_BALL",
+   "kind": "gso",
+   "hdri": "cannon_1k.hdr",
+   "seed": 1041,
+   "roughness": 0.42
+  },
+  {
+   "obj": "Top_Paw_Dog_Bowl_Blue_Paw_Bone_Ceramic_25_fl_oz_total",
+   "kind": "gso",
+   "hdri": "comfy_cafe_1k.hdr",
+   "seed": 1042,
+   "roughness": 0.55
+  },
+  {
+   "obj": "Air_Hogs_Wind_Flyers_Set_Airplane_Red",
+   "kind": "gso",
+   "hdri": "hotel_room_1k.hdr",
+   "seed": 1043,
+   "roughness": 0.52
+  },
+  {
+   "obj": "Timberland_Mens_Earthkeepers_Stormbuck_Lite_Plain_Toe_Oxford",
+   "kind": "gso",
+   "hdri": "lebombo_1k.hdr",
+   "seed": 1044,
+   "roughness": 0.41
+  },
+  {
+   "obj": "Ecoforms_Plant_Container_B4_Har",
+   "kind": "gso",
+   "hdri": "meadow_2_1k.hdr",
+   "seed": 1045,
+   "roughness": 0.49
+  },
+  {
+   "obj": "Ecoforms_Plant_Container_Quadra_Sand_QP6",
+   "kind": "gso",
+   "hdri": "reading_room_1k.hdr",
+   "seed": 1046,
+   "roughness": 0.48
+  },
+  {
+   "obj": "JA_Henckels_International_Premio_Cutlery_Block_Set_14Piece",
+   "kind": "gso",
+   "hdri": "wide_street_01_1k.hdr",
+   "seed": 1047,
+   "roughness": 0.57
+  },
+  {
+   "obj": "Pok\u00e9mon_Omega_Ruby_Alpha_Sapphire_Dual_Pack_Nintendo_3DS",
+   "kind": "gso",
+   "hdri": "artist_workshop_1k.hdr",
+   "seed": 1048,
+   "roughness": 0.53
+  },
+  {
+   "obj": "BIRD_RATTLE",
+   "kind": "gso",
+   "hdri": "autoshop_01_1k.hdr",
+   "seed": 1049,
+   "roughness": 0.42
+  },
+  {
+   "obj": "Asus_Sabertooth_990FX_20_Motherboard_ATX_Socket_AM3",
+   "kind": "gso",
+   "hdri": "autumn_park_1k.hdr",
+   "seed": 1050,
+   "roughness": 0.6
+  },
+  {
+   "obj": "Office_Depot_HP_2_Remanufactured_Ink_Cartridges_Color_Cyan_Magenta_Yellow_3_count",
+   "kind": "gso",
+   "hdri": "buikslotermeerplein_1k.hdr",
+   "seed": 1051,
+   "roughness": 0.38
+  },
+  {
+   "obj": "Ecoforms_Plant_Container_S24NATURAL",
+   "kind": "gso",
+   "hdri": "canary_wharf_1k.hdr",
+   "seed": 1052,
+   "roughness": 0.45
+  },
+  {
+   "obj": "Nescafe_Momento_Mocha_Specialty_Coffee_Mix_8_ct",
+   "kind": "gso",
+   "hdri": "cannon_1k.hdr",
+   "seed": 1053,
+   "roughness": 0.54
+  },
+  {
+   "obj": "Avengers_Thor_PLlrpYniaeB",
+   "kind": "gso",
+   "hdri": "comfy_cafe_1k.hdr",
+   "seed": 1054,
+   "roughness": 0.39
+  },
+  {
+   "obj": "Reebok_R_DANCE_FLASH",
+   "kind": "gso",
+   "hdri": "hotel_room_1k.hdr",
+   "seed": 1055,
+   "roughness": 0.47
+  },
+  {
+   "obj": "Timberland_Mens_Earthkeepers_Casco_Bay_Canvas_Oxford",
+   "kind": "gso",
+   "hdri": "lebombo_1k.hdr",
+   "seed": 1056,
+   "roughness": 0.36
+  },
+  {
+   "obj": "Ecoforms_Saucer_SQ3_Turquoise",
+   "kind": "gso",
+   "hdri": "meadow_2_1k.hdr",
+   "seed": 1057,
+   "roughness": 0.52
+  },
+  {
+   "obj": "KS_Chocolate_Cube_Box_Assortment_By_Neuhaus_2010_Ounces",
+   "kind": "gso",
+   "hdri": "reading_room_1k.hdr",
+   "seed": 1058,
+   "roughness": 0.54
+  },
+  {
+   "obj": "Hey_You_Pikachu_Nintendo_64",
+   "kind": "gso",
+   "hdri": "wide_street_01_1k.hdr",
+   "seed": 1059,
+   "roughness": 0.49
+  },
+  {
+   "obj": "RedBlack_Nintendo_3DSXL",
+   "kind": "gso",
+   "hdri": "artist_workshop_1k.hdr",
+   "seed": 1060,
+   "roughness": 0.57
+  },
+  {
+   "obj": "Womens_Canvas_Bahama_in_Black",
+   "kind": "gso",
+   "hdri": "autoshop_01_1k.hdr",
+   "seed": 1061,
+   "roughness": 0.43
+  },
+  {
+   "obj": "Office_Depot_Canon_PGI22_Remanufactured_Ink_Cartridge_Black",
+   "kind": "gso",
+   "hdri": "autumn_park_1k.hdr",
+   "seed": 1062,
+   "roughness": 0.52
+  },
+  {
+   "obj": "Ecoforms_Plant_Container_QP_Harvest",
+   "kind": "gso",
+   "hdri": "buikslotermeerplein_1k.hdr",
+   "seed": 1063,
+   "roughness": 0.5
+  },
+  {
+   "obj": "Perricone_MD_AcylGlutathione_Eye_Lid_Serum",
+   "kind": "gso",
+   "hdri": "canary_wharf_1k.hdr",
+   "seed": 1064,
+   "roughness": 0.49
+  },
+  {
+   "obj": "Threshold_Porcelain_Spoon_Rest_White",
+   "kind": "gso",
+   "hdri": "cannon_1k.hdr",
+   "seed": 1065,
+   "roughness": 0.46
+  },
+  {
+   "obj": "Reebok_REALFLEX_SELECT",
+   "kind": "gso",
+   "hdri": "comfy_cafe_1k.hdr",
+   "seed": 1066,
+   "roughness": 0.56
+  },
+  {
+   "obj": "Weston_No_33_Signature_Sausage_Tonic_12_fl_oz",
+   "kind": "gso",
+   "hdri": "hotel_room_1k.hdr",
+   "seed": 1067,
+   "roughness": 0.59
+  },
+  {
+   "obj": "Fresca_Peach_Citrus_Sparkling_Flavored_Soda_12_PK",
+   "kind": "gso",
+   "hdri": "lebombo_1k.hdr",
+   "seed": 1068,
+   "roughness": 0.47
+  },
+  {
+   "obj": "3M_Vinyl_Tape_Green_1_x_36_yd",
+   "kind": "gso",
+   "hdri": "meadow_2_1k.hdr",
+   "seed": 1069,
+   "roughness": 0.52
+  },
+  {
+   "obj": "Seagate_1TB_Backup_Plus_portable_drive_for_Mac",
+   "kind": "gso",
+   "hdri": "reading_room_1k.hdr",
+   "seed": 1070,
+   "roughness": 0.37
+  },
+  {
+   "obj": "Perricoen_MD_No_Concealer_Concealer",
+   "kind": "gso",
+   "hdri": "wide_street_01_1k.hdr",
+   "seed": 1071,
+   "roughness": 0.53
+  },
+  {
+   "obj": "Thomas_Friends_Wooden_Railway_Deluxe_Track_Accessory_Pack",
+   "kind": "gso",
+   "hdri": "artist_workshop_1k.hdr",
+   "seed": 1072,
+   "roughness": 0.51
+  },
+  {
+   "obj": "Court_Attitude",
+   "kind": "gso",
+   "hdri": "autoshop_01_1k.hdr",
+   "seed": 1073,
+   "roughness": 0.6
+  },
+  {
+   "obj": "Pepsi_Caffeine_Free_Diet_12_CT",
+   "kind": "gso",
+   "hdri": "autumn_park_1k.hdr",
+   "seed": 1074,
+   "roughness": 0.56
+  },
+  {
+   "obj": "ZX700_mf9Pc06uL06",
+   "kind": "gso",
+   "hdri": "buikslotermeerplein_1k.hdr",
+   "seed": 1075,
+   "roughness": 0.42
+  },
+  {
+   "obj": "Mario_Luigi_Dream_Team_Nintendo_3DS_Game",
+   "kind": "gso",
+   "hdri": "canary_wharf_1k.hdr",
+   "seed": 1076,
+   "roughness": 0.45
+  },
+  {
+   "obj": "KID_ROOM_FURNITURE_SET_1",
+   "kind": "gso",
+   "hdri": "cannon_1k.hdr",
+   "seed": 1077,
+   "roughness": 0.52
+  },
+  {
+   "obj": "Ecoforms_Plant_Saucer_SQ1HARVEST",
+   "kind": "gso",
+   "hdri": "comfy_cafe_1k.hdr",
+   "seed": 1078,
+   "roughness": 0.36
+  },
+  {
+   "obj": "Big_Dot_Aqua_Pencil_Case",
+   "kind": "gso",
+   "hdri": "hotel_room_1k.hdr",
+   "seed": 1079,
+   "roughness": 0.47
+  },
+  {
+   "obj": "3D_Dollhouse_Sink",
+   "kind": "gso",
+   "hdri": "lebombo_1k.hdr",
+   "seed": 1080,
+   "roughness": 0.39
+  },
+  {
+   "obj": "Just_For_Men_Shampoo_In_Haircolor_Darkest_Brown_50",
+   "kind": "gso",
+   "hdri": "meadow_2_1k.hdr",
+   "seed": 1081,
+   "roughness": 0.38
+  },
+  {
+   "obj": "DINNING_ROOM_FURNITURE_SET_1",
+   "kind": "gso",
+   "hdri": "reading_room_1k.hdr",
+   "seed": 1082,
+   "roughness": 0.36
+  },
+  {
+   "obj": "Perricone_MD_Omega_3_Supplements",
+   "kind": "gso",
+   "hdri": "wide_street_01_1k.hdr",
+   "seed": 1083,
+   "roughness": 0.54
+  },
+  {
+   "obj": "Sonicare_2_Series_Toothbrush_Plaque_Control",
+   "kind": "gso",
+   "hdri": "artist_workshop_1k.hdr",
+   "seed": 1084,
+   "roughness": 0.38
+  },
+  {
+   "obj": "Tory_Burch_Sabe_65mm_Bootie_Split_Suede_in_Caramel",
+   "kind": "gso",
+   "hdri": "autoshop_01_1k.hdr",
+   "seed": 1085,
+   "roughness": 0.41
+  },
+  {
+   "obj": "Creatine_Monohydrate",
+   "kind": "gso",
+   "hdri": "autumn_park_1k.hdr",
+   "seed": 1086,
+   "roughness": 0.45
+  },
+  {
+   "obj": "MARTIN_WEDGE_LACE_BOOT",
+   "kind": "gso",
+   "hdri": "buikslotermeerplein_1k.hdr",
+   "seed": 1087,
+   "roughness": 0.57
+  },
+  {
+   "obj": "Mens_Mako_Canoe_Moc_2Eye_Boat_Shoe_in_OysterTaupe_otyRrfvPMiA",
+   "kind": "gso",
+   "hdri": "canary_wharf_1k.hdr",
+   "seed": 1088,
+   "roughness": 0.37
+  },
+  {
+   "obj": "Nickelodeon_The_Spongebob_Movie_PopAPart_Spongebob",
+   "kind": "gso",
+   "hdri": "cannon_1k.hdr",
+   "seed": 1089,
+   "roughness": 0.46
+  },
+  {
+   "obj": "Epson_T5803_Ink_Cartridge_Magenta_1pack",
+   "kind": "gso",
+   "hdri": "comfy_cafe_1k.hdr",
+   "seed": 1090,
+   "roughness": 0.49
+  },
+  {
+   "obj": "TWIST_SHAPE",
+   "kind": "gso",
+   "hdri": "hotel_room_1k.hdr",
+   "seed": 1091,
+   "roughness": 0.57
+  },
+  {
+   "obj": "LEGO_Bricks_More_Creative_Suitcase",
+   "kind": "gso",
+   "hdri": "lebombo_1k.hdr",
+   "seed": 1092,
+   "roughness": 0.55
+  },
+  {
+   "obj": "Cole_Hardware_Antislip_Surfacing_Material_White",
+   "kind": "gso",
+   "hdri": "meadow_2_1k.hdr",
+   "seed": 1093,
+   "roughness": 0.57
+  },
+  {
+   "obj": "Leap_Frog_Paint_Dabber_Dot_Art_5_paint_bottles",
+   "kind": "gso",
+   "hdri": "reading_room_1k.hdr",
+   "seed": 1094,
+   "roughness": 0.42
+  },
+  {
+   "obj": "Pony_C_Clamp_1440",
+   "kind": "gso",
+   "hdri": "wide_street_01_1k.hdr",
+   "seed": 1095,
+   "roughness": 0.45
+  },
+  {
+   "obj": "Tory_Burch_Reva_Metal_Logo_Litus_Snake_Print_in_dark_BranchGold",
+   "kind": "gso",
+   "hdri": "artist_workshop_1k.hdr",
+   "seed": 1096,
+   "roughness": 0.44
+  },
+  {
+   "obj": "Ecoforms_Plant_Pot_GP9_SAND",
+   "kind": "gso",
+   "hdri": "autoshop_01_1k.hdr",
+   "seed": 1097,
+   "roughness": 0.57
+  },
+  {
+   "obj": "Imaginext_Castle_Ogre",
+   "kind": "gso",
+   "hdri": "autumn_park_1k.hdr",
+   "seed": 1098,
+   "roughness": 0.59
+  },
+  {
+   "obj": "ASICS_GELBlur33_20_GS_Flash_YellowHot_PunchSilver",
+   "kind": "gso",
+   "hdri": "buikslotermeerplein_1k.hdr",
+   "seed": 1099,
+   "roughness": 0.39
+  }
+ ]
+}

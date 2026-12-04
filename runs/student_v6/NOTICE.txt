@@ -1,0 +1,6 @@
+This FLUX Model is licensed by Black Forest Labs Inc. under the FLUX Non-Commercial License. Copyright Black Forest Labs Inc. IN NO EVENT SHALL BLACK FOREST LABS INC. BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH USE OF THIS MODEL.
+
+StateSlider modifies FLUX.2 [klein] Base 9B with trained LoRA adapters and two
+state-conditioning networks. The step-3000 checkpoint contains these adapters
+and networks. Rights to use the derivative are granted directly by Black Forest
+Labs Inc. under the accompanying FLUX-LICENSE.md.

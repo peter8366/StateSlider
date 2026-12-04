@@ -1,0 +1,293 @@
+{
+ "hdri_dir": "data/groupslide3d/hdri",
+ "common": {
+  "edits": "gold,blue,aged,moss",
+  "strengths": "0,0.25,0.5,0.75,1",
+  "nviews": 3,
+  "samples": 64,
+  "res": 512
+ },
+ "groups": [
+  {
+   "obj": "Asus_Sabertooth_Z97_MARK_1_Motherboard_ATX_LGA1150_Socket",
+   "kind": "gso",
+   "hdri": "hotel_room_1k.hdr",
+   "seed": 1007,
+   "roughness": 0.48
+  },
+  {
+   "obj": "CONE_SORTING_kg5fbARBwts",
+   "kind": "gso",
+   "hdri": "wide_street_01_1k.hdr",
+   "seed": 1023,
+   "roughness": 0.42
+  },
+  {
+   "obj": "Chelsea_lo_fl_rdheel_nQ0LPNF1oMw",
+   "kind": "gso",
+   "hdri": "autoshop_01_1k.hdr",
+   "seed": 1037,
+   "roughness": 0.46
+  },
+  {
+   "obj": "Cream_Tieks_Italian_Leather_Ballet_Flats",
+   "kind": "gso",
+   "hdri": "buikslotermeerplein_1k.hdr",
+   "seed": 1015,
+   "roughness": 0.41
+  },
+  {
+   "obj": "DPC_tropical_Trends_Hat",
+   "kind": "gso",
+   "hdri": "autoshop_01_1k.hdr",
+   "seed": 1025,
+   "roughness": 0.38
+  },
+  {
+   "obj": "D_ROSE_773_II_Kqclsph05pE",
+   "kind": "gso",
+   "hdri": "lebombo_1k.hdr",
+   "seed": 1008,
+   "roughness": 0.36
+  },
+  {
+   "obj": "F10_TRX_FG_ssscuo9tGxb",
+   "kind": "gso",
+   "hdri": "artist_workshop_1k.hdr",
+   "seed": 1012,
+   "roughness": 0.46
+  },
+  {
+   "obj": "GRANDMOTHER",
+   "kind": "gso",
+   "hdri": "cannon_1k.hdr",
+   "seed": 1029,
+   "roughness": 0.5
+  },
+  {
+   "obj": "HAMMER_BALL",
+   "kind": "gso",
+   "hdri": "cannon_1k.hdr",
+   "seed": 1041,
+   "roughness": 0.42
+  },
+  {
+   "obj": "Kingston_DT4000MR_G2_Management_Ready_USB_64GB",
+   "kind": "gso",
+   "hdri": "comfy_cafe_1k.hdr",
+   "seed": 1006,
+   "roughness": 0.36
+  },
+  {
+   "obj": "Kotex_U_Barely_There_Liners_Thin_60_count",
+   "kind": "gso",
+   "hdri": "buikslotermeerplein_1k.hdr",
+   "seed": 1027,
+   "roughness": 0.55
+  },
+  {
+   "obj": "LEGO_Star_Wars_Advent_Calendar",
+   "kind": "gso",
+   "hdri": "hotel_room_1k.hdr",
+   "seed": 1031,
+   "roughness": 0.44
+  },
+  {
+   "obj": "Marc_Anthony_True_Professional_Oil_of_Morocco_Argan_Oil_Treatment",
+   "kind": "gso",
+   "hdri": "buikslotermeerplein_1k.hdr",
+   "seed": 1003,
+   "roughness": 0.37
+  },
+  {
+   "obj": "Melissa_Doug_Chunky_Puzzle_Vehicles",
+   "kind": "gso",
+   "hdri": "autoshop_01_1k.hdr",
+   "seed": 1013,
+   "roughness": 0.56
+  },
+  {
+   "obj": "Mens_Billfish_Slip_On_in_Coffee_e8bPKE9Lfgo",
+   "kind": "gso",
+   "hdri": "reading_room_1k.hdr",
+   "seed": 1010,
+   "roughness": 0.37
+  },
+  {
+   "obj": "Mens_Largo_Slip_On_in_Taupe_gooyS417q4R",
+   "kind": "gso",
+   "hdri": "meadow_2_1k.hdr",
+   "seed": 1009,
+   "roughness": 0.46
+  },
+  {
+   "obj": "Office_Depot_HP_61Tricolor_Ink_Cartridge",
+   "kind": "gso",
+   "hdri": "autumn_park_1k.hdr",
+   "seed": 1002,
+   "roughness": 0.51
+  },
+  {
+   "obj": "Office_Depot_HP_950XL_Ink_Cartridge_Black_CN045AN",
+   "kind": "gso",
+   "hdri": "lebombo_1k.hdr",
+   "seed": 1032,
+   "roughness": 0.49
+  },
+  {
+   "obj": "Olive_Kids_Birdie_Lunch_Box",
+   "kind": "gso",
+   "hdri": "meadow_2_1k.hdr",
+   "seed": 1033,
+   "roughness": 0.37
+  },
+  {
+   "obj": "Olive_Kids_Game_On_Munch_n_Lunch",
+   "kind": "gso",
+   "hdri": "wide_street_01_1k.hdr",
+   "seed": 1035,
+   "roughness": 0.4
+  },
+  {
+   "obj": "Ortho_Forward_Facing_QCaor9ImJ2G",
+   "kind": "gso",
+   "hdri": "autumn_park_1k.hdr",
+   "seed": 1026,
+   "roughness": 0.43
+  },
+  {
+   "obj": "Pepsi_Cola_Wild_Cherry_Diet_12_12_fl_oz_355_ml_cans_144_fl_oz_426_lt",
+   "kind": "gso",
+   "hdri": "reading_room_1k.hdr",
+   "seed": 1022,
+   "roughness": 0.56
+  },
+  {
+   "obj": "Perricone_MD_No_Lipstick_Lipstick",
+   "kind": "gso",
+   "hdri": "autumn_park_1k.hdr",
+   "seed": 1038,
+   "roughness": 0.43
+  },
+  {
+   "obj": "Perricone_MD_The_Cold_Plasma_Face_Eyes_Duo",
+   "kind": "gso",
+   "hdri": "artist_workshop_1k.hdr",
+   "seed": 1024,
+   "roughness": 0.39
+  },
+  {
+   "obj": "Perricone_MD_The_Power_Treatments",
+   "kind": "gso",
+   "hdri": "lebombo_1k.hdr",
+   "seed": 1020,
+   "roughness": 0.59
+  },
+  {
+   "obj": "Perricone_MD_Vitamin_C_Ester_Serum",
+   "kind": "gso",
+   "hdri": "reading_room_1k.hdr",
+   "seed": 1034,
+   "roughness": 0.36
+  },
+  {
+   "obj": "Poppin_File_Sorter_White",
+   "kind": "gso",
+   "hdri": "canary_wharf_1k.hdr",
+   "seed": 1004,
+   "roughness": 0.48
+  },
+  {
+   "obj": "Progressive_Rubber_Spatulas_3_count",
+   "kind": "gso",
+   "hdri": "autumn_park_1k.hdr",
+   "seed": 1014,
+   "roughness": 0.38
+  },
+  {
+   "obj": "QAbsorb_CoQ10",
+   "kind": "gso",
+   "hdri": "comfy_cafe_1k.hdr",
+   "seed": 1018,
+   "roughness": 0.49
+  },
+  {
+   "obj": "Room_Essentials_Dish_Drainer_Collapsible_White",
+   "kind": "gso",
+   "hdri": "cannon_1k.hdr",
+   "seed": 1005,
+   "roughness": 0.44
+  },
+  {
+   "obj": "STACKING_BEAR_V04KKgGBn2A",
+   "kind": "gso",
+   "hdri": "canary_wharf_1k.hdr",
+   "seed": 1016,
+   "roughness": 0.51
+  },
+  {
+   "obj": "SUPERSTAR_CLR",
+   "kind": "gso",
+   "hdri": "canary_wharf_1k.hdr",
+   "seed": 1040,
+   "roughness": 0.46
+  },
+  {
+   "obj": "Saccharomyces_Boulardii_MOS_Value_Size",
+   "kind": "gso",
+   "hdri": "cannon_1k.hdr",
+   "seed": 1017,
+   "roughness": 0.59
+  },
+  {
+   "obj": "Schleich_Allosaurus",
+   "kind": "gso",
+   "hdri": "wide_street_01_1k.hdr",
+   "seed": 1011,
+   "roughness": 0.37
+  },
+  {
+   "obj": "TERREX_FAST_R",
+   "kind": "gso",
+   "hdri": "autoshop_01_1k.hdr",
+   "seed": 1001,
+   "roughness": 0.39
+  },
+  {
+   "obj": "Tag_Dishtowel_Dobby_Stripe_Blue_18_x_26",
+   "kind": "gso",
+   "hdri": "canary_wharf_1k.hdr",
+   "seed": 1028,
+   "roughness": 0.4
+  },
+  {
+   "obj": "Timberland_Mens_Classic_2Eye_Boat_Shoe",
+   "kind": "gso",
+   "hdri": "meadow_2_1k.hdr",
+   "seed": 1021,
+   "roughness": 0.36
+  },
+  {
+   "obj": "Timberland_Womens_Earthkeepers_Classic_Unlined_Boat_Shoe",
+   "kind": "gso",
+   "hdri": "comfy_cafe_1k.hdr",
+   "seed": 1030,
+   "roughness": 0.51
+  },
+  {
+   "obj": "Top_Paw_Dog_Bowl_Blue_Paw_Bone_Ceramic_25_fl_oz_total",
+   "kind": "gso",
+   "hdri": "comfy_cafe_1k.hdr",
+   "seed": 1042,
+   "roughness": 0.55
+  },
+  {
+   "obj": "Toys_R_Us_Treat_Dispenser_Smart_Puzzle_Foobler",
+   "kind": "gso",
+   "hdri": "hotel_room_1k.hdr",
+   "seed": 1019,
+   "roughness": 0.45
+  }
+ ],
+ "note": "first 40 groups of data/gso_bench/meta.json order (entries copied from bench_config.json); multi-stage families burn,frost,patina"
+}

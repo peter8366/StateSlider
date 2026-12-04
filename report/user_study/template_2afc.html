@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>사진 편집 비교 평가</title>
+<style>
+/* Layout: one trial at a time; instruction on top, two result grids (A | B) side by side (stacked on narrow screens), two A/B questions below. */
+:root {
+  --bg: #f7f7f5; --panel: #ffffff; --fg: #1b1d1c; --mut: #5f6461; --line: #dcdedb;
+  --accent: #2a78d6; --accent-soft: #e4effb; --sel-fg: #ffffff; --warn: #b4532a;
+  --sans: system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #141615; --panel: #1c1f1d; --fg: #e8ebe9; --mut: #a2a8a4; --line: #313633;
+  --accent: #5d9de6; --accent-soft: #1d2e44; --sel-fg: #0d1520; --warn: #e69a74; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #141615; --panel: #1c1f1d; --fg: #e8ebe9; --mut: #a2a8a4; --line: #313633;
+  --accent: #5d9de6; --accent-soft: #1d2e44; --sel-fg: #0d1520; --warn: #e69a74; color-scheme: dark }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--sans); font-size: 15px; line-height: 1.55; }
+.wrap { max-width: 1360px; margin: 0 auto; padding: 0 16px; }
+header { position: sticky; top: 0; z-index: 3; background: var(--panel); border-bottom: 1px solid var(--line); }
+header .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; padding-block: 10px; }
+h1 { font-size: 17px; margin: 0; }
+.prog { display: flex; align-items: center; gap: 8px; color: var(--mut); font-size: 13px; font-variant-numeric: tabular-nums; margin-left: auto; }
+.track { width: 160px; height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; }
+.fill { height: 100%; width: 0; background: var(--accent); }
+main { padding-block: 18px 60px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px; }
+.intro p, .intro li { max-width: 760px; }
+input[type=text] { font: inherit; color: var(--fg); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 7px 10px; width: min(320px, 100%); }
+button { font: inherit; cursor: pointer; border-radius: 7px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); padding: 7px 14px; }
+button.primary { background: var(--accent); color: var(--sel-fg); border-color: var(--accent); }
+button:disabled { opacity: .45; cursor: default; }
+.instr { font-size: 16px; margin: 0 0 12px; }
+.instr b { font-weight: 650; }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+@media (max-width: 900px) { .pair { grid-template-columns: minmax(0, 1fr); } }
+figure { margin: 0; }
+figure img { width: 100%; height: auto; display: block; border-radius: 6px; border: 1px solid var(--line); }
+figcaption { font-weight: 700; font-size: 18px; margin-bottom: 6px; }
+.cols { display: grid; grid-template-columns: repeat(4, 1fr); color: var(--mut); font-size: 12px; text-align: center; margin-top: 4px; }
+.qs { margin-top: 16px; display: grid; gap: 12px; }
+.q { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; }
+.q .txt { flex: 1 1 420px; }
+.q .opts { display: flex; gap: 8px; }
+.q button.sel { background: var(--accent); color: var(--sel-fg); border-color: var(--accent); }
+.nav { display: flex; gap: 10px; justify-content: space-between; margin-top: 16px; }
+.mut { color: var(--mut); font-size: 13px; }
+textarea { width: 100%; min-height: 120px; font: 12px ui-monospace, Menlo, monospace; color: var(--fg); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 8px; }
+.hidden { display: none; }
+.warn { color: var(--warn); }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>사진 편집 비교 평가</h1>
+  <div class="prog"><span id="progtxt">시작 전</span><div class="track"><div class="fill" id="fill"></div></div></div>
+</div></header>
+<main class="wrap">
+
+<section id="intro" class="card intro">
+  <p>같은 물체를 찍은 <b>사진 3장</b>을 하나의 지시문(예: "이끼로 덮어라")과 <b>슬라이더 하나</b>로 조금씩 편집한 결과를 비교합니다.
+  각 문항에서 두 방법(A, B)의 결과가 나란히 나옵니다. 행은 사진 1~3, 열은 원본과 슬라이더 25%, 50%, 75% 지점입니다.</p>
+  <ol>
+    <li><b>질문 1 (동시 변화):</b> 세 사진이 <b>함께</b> 변하는 쪽은 어느 것인가요? 각 단계에서 세 사진의 같은 부분이 같은 정도로 변해 있는 쪽을 고르세요.</li>
+    <li><b>질문 2 (자연스러운 중간 상태):</b> 지시문이 <b>실제로 진행되는 중간 모습</b>처럼 보이는 쪽은 어느 것인가요? 예를 들어 이끼라면 일부가 실제로 덮여 가는 모습이 반투명한 초록 막보다 자연스럽습니다.</li>
+  </ol>
+  <p class="mut">정답은 없습니다. 오래 고민하지 말고 첫인상으로 골라 주세요. 총 <span id="ntr"></span>문항, 약 10분 걸립니다. 진행 상황은 이 브라우저에 저장되어 창을 닫아도 이어서 할 수 있습니다.</p>
+  <p><label>이름 또는 별명: <input type="text" id="rater" autocomplete="off"></label></p>
+  <button class="primary" id="start">시작하기</button>
+  <p class="mut warn hidden" id="namewarn">이름을 입력해 주세요.</p>
+</section>
+
+<section id="trial" class="card hidden">
+  <p class="instr">지시문: <b id="instr"></b></p>
+  <div class="pair">
+    <figure><figcaption>A</figcaption><img id="imgA" alt="방법 A의 결과: 사진 3장 × 원본과 슬라이더 25/50/75%"><div class="cols"><span>원본</span><span>25%</span><span>50%</span><span>75%</span></div></figure>
+    <figure><figcaption>B</figcaption><img id="imgB" alt="방법 B의 결과: 사진 3장 × 원본과 슬라이더 25/50/75%"><div class="cols"><span>원본</span><span>25%</span><span>50%</span><span>75%</span></div></figure>
+  </div>
+  <div class="qs">
+    <div class="q" data-q="q1"><span class="txt"><b>질문 1.</b> 세 사진이 함께(같은 부분이 같은 정도로) 변하는 쪽은?</span>
+      <span class="opts"><button data-v="A">A</button><button data-v="B">B</button></span></div>
+    <div class="q" data-q="q2"><span class="txt"><b>질문 2.</b> 지시문이 실제로 진행되는 자연스러운 중간 모습은?</span>
+      <span class="opts"><button data-v="A">A</button><button data-v="B">B</button></span></div>
+  </div>
+  <div class="nav"><button id="prev">이전</button><button class="primary" id="next" disabled>다음</button></div>
+</section>
+
+<section id="done" class="card hidden">
+  <p><b>끝났습니다. 감사합니다!</b> 아래 결과 코드를 복사해서 보내 주시거나, CSV 파일을 저장해서 보내 주세요.</p>
+  <textarea id="code" readonly></textarea>
+  <p><button class="primary" id="copy">결과 코드 복사</button> <button id="csv">CSV 저장</button> <span class="mut" id="copymsg"></span></p>
+</section>
+
+</main>
+<script>
+const STUDY = /*STUDY*/'v1';
+const TRIALS = /*TRIALS*/[];
+const IMGS = /*IMGS*/{};
+const $ = id => document.getElementById(id);
+$('ntr').textContent = TRIALS.length;
+function hash(s) { let h = 2166136261; for (const c of s) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
+function rngOf(seed) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed);
+  t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function store(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+function load(k) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : null; } catch (e) { return null; } }
+const skey = r => 'gs2afc:' + (STUDY === 'v1' ? '' : STUDY + ':') + r;   // v1 keeps its original key
+let S = null;   // state: rater, order (trial index list), swap (bool per trial), ans {tid: {q1, q2, ms}}, cur
+function plan(rater) {
+  const r = rngOf(hash(rater)); const order = TRIALS.map((_, i) => i);
+  for (let i = order.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
+  return { rater, order, swap: TRIALS.map(() => r() < .5), ans: {}, cur: 0, started: new Date().toISOString() };
+}
+function sides(i) { const t = TRIALS[i]; return S.swap[i] ? [t.b, t.a] : [t.a, t.b]; }
+let shownAt = 0;
+function show() {
+  const n = TRIALS.length;
+  $('fill').style.width = (100 * Object.keys(S.ans).length / n) + '%';
+  $('progtxt').textContent = `${Math.min(S.cur + 1, n)} / ${n}`;
+  if (S.cur >= n) return finish();
+  const i = S.order[S.cur], t = TRIALS[i], [L, R] = sides(i);
+  $('instr').textContent = t.instr; $('imgA').src = IMGS[L]; $('imgB').src = IMGS[R];
+  const a = S.ans[t.id] || {};
+  document.querySelectorAll('.q').forEach(q => q.querySelectorAll('button').forEach(b => {
+    const pick = a[q.dataset.q]; b.classList.toggle('sel', !!pick && ((b.dataset.v === 'A' && pick === L) || (b.dataset.v === 'B' && pick === R)));
+  }));
+  $('next').disabled = !(a.q1 && a.q2); $('prev').disabled = S.cur === 0; shownAt = performance.now();
+  window.scrollTo({ top: 0 });
+}
+document.querySelectorAll('.q button').forEach(b => b.addEventListener('click', () => {
+  const i = S.order[S.cur], t = TRIALS[i], [L, R] = sides(i), q = b.closest('.q').dataset.q;
+  const a = S.ans[t.id] || {}; a[q] = b.dataset.v === 'A' ? L : R; a.left = L; a.right = R;
+  a.ms = Math.round((a.ms || 0) + performance.now() - shownAt); shownAt = performance.now();
+  S.ans[t.id] = a; store(skey(S.rater), S); show();
+}));
+$('next').addEventListener('click', () => { S.cur++; store(skey(S.rater), S); show(); });
+$('prev').addEventListener('click', () => { if (S.cur > 0) { S.cur--; show(); } });
+$('start').addEventListener('click', () => {
+  const r = $('rater').value.trim(); if (!r) { $('namewarn').classList.remove('hidden'); return; }
+  S = load(skey(r)) || plan(r);
+  $('intro').classList.add('hidden'); $('trial').classList.remove('hidden'); show();
+});
+function result() { return { study: STUDY, rater: S.rater, started: S.started, finished: new Date().toISOString(), n: TRIALS.length,
+  answers: TRIALS.map(t => ({ t: t.id, ...(S.ans[t.id] || {}) })) }; }
+function finish() {
+  $('trial').classList.add('hidden'); $('done').classList.remove('hidden');
+  const js = JSON.stringify(result()); $('code').value = btoa(unescape(encodeURIComponent(js)));
+}
+$('copy').addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText($('code').value); $('copymsg').textContent = '복사했습니다.'; }
+  catch (e) { $('code').select(); $('copymsg').textContent = '자동 복사가 안 되면 위 상자를 선택해서 복사해 주세요.'; }
+});
+$('csv').addEventListener('click', () => {
+  const r = result(); const rows = [['rater', 'trial', 'q1', 'q2', 'left', 'right', 'ms']];
+  for (const a of r.answers) rows.push([r.rater, a.t, a.q1 || '', a.q2 || '', a.left || '', a.right || '', a.ms || '']);
+  const blob = new Blob([rows.map(x => x.join(',')).join('\n')], { type: 'text/csv' });
+  const u = URL.createObjectURL(blob); const el = document.createElement('a');
+  el.href = u; el.download = `2afc_${STUDY}_${r.rater}.csv`; document.body.appendChild(el); el.click(); el.remove(); URL.revokeObjectURL(u);
+});
+</script>
+</body>
+</html>

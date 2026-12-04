@@ -1,0 +1,6 @@
+{"left": ["Cover the object with green moss, starting from the left.", "front-left"],
+ "right": ["Cover the object with green moss, starting from the right.", "front-right"],
+ "bottom": ["Cover the object with green moss, starting from the bottom.", "front-down"],
+ "front": ["Cover the object with green moss, starting from the front.", "front-front"],
+ "topright": ["Cover the object with green moss, starting from the top right corner.", "radial-up-right"],
+ "default": ["Cover the object with green moss.", "front-up"]}

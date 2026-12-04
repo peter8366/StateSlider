@@ -1,0 +1,377 @@
+{
+  ".gitattributes": {
+    "group": "setup",
+    "sha256": "560b70cd0abf1d7b207e47c4d530de292890d6a5baecacf59e2febd8e49b93cc",
+    "bytes": 65
+  },
+  ".gitignore": {
+    "group": "setup",
+    "sha256": "0b99c79b677a6cfd8f14f0cdadcac05b6357590c03c66c4dc3df9da8ecf72790",
+    "bytes": 711
+  },
+  "README.md": {
+    "group": "setup",
+    "sha256": "5247f8f93c4d5504614714b4a104e024f3f871a565400f686066d16c6b93fc97",
+    "bytes": 6234
+  },
+  "data/dir_instructions.json": {
+    "group": "data",
+    "sha256": "c543ac42f709760f0e2420fb2dfe6751f108ad6bb86539d8a9df0228c02916d5",
+    "bytes": 524
+  },
+  "data/gso_bench/heldout32.txt": {
+    "group": "data",
+    "sha256": "dbae6653c5ee386d6b7f3b8cc064d0da039f83cc3858840efad797914aefa6a8",
+    "bytes": 1189
+  },
+  "data/process_nouns.json": {
+    "group": "parser",
+    "sha256": "b95dd9e9bf3255347a939475ea0d86c3ed35e0a91e3a3d8b818b1310ead7c6a7",
+    "bytes": 21625
+  },
+  "data/process_prompts.json": {
+    "group": "parser",
+    "sha256": "046ab188bea6a3706a9b5392b7811b7f84008703393d5f89f53e96ba7b105396",
+    "bytes": 22966
+  },
+  "data/process_specs.json": {
+    "group": "parser",
+    "sha256": "776ad36b3a98622ff1a090fd5c58981e537946a2e4ec99b5539a443a64c943de",
+    "bytes": 201862
+  },
+  "eval/dir_bench.py": {
+    "group": "metrics",
+    "sha256": "a62a838572ddb23a2bbe1831889b6f2495afbaa7d15fcde6183c400b9da64446",
+    "bytes": 4607
+  },
+  "eval/endpoint_gt.py": {
+    "group": "eval",
+    "sha256": "d4e707cf479a35815cb51dea9af47660b249671e1b9ed4319089bbc197740862",
+    "bytes": 2453
+  },
+  "eval/extra_metrics.py": {
+    "group": "eval",
+    "sha256": "aba98ce4beced6dd61a0353862061859d3ceb6f8d1bd7b4111c3faec61764c23",
+    "bytes": 12757
+  },
+  "eval/multistage_metrics.py": {
+    "group": "eval",
+    "sha256": "705e9673525facb58ec767d91d7f04c9cadf22a63b5b4e44291747728af0bc34",
+    "bytes": 4345
+  },
+  "eval/real_spread.py": {
+    "group": "metrics",
+    "sha256": "930fcbbf53c9b841b7386393051803bbf407477174cb7ab203d913df312a19a9",
+    "bytes": 4326
+  },
+  "eval/sync_metrics.py": {
+    "group": "metrics",
+    "sha256": "bc318df5fc53d079e16ed6ab1158926f6394474b5456ed1eed13ba6fb153272b",
+    "bytes": 10364
+  },
+  "eval/vggt_points.py": {
+    "group": "infer",
+    "sha256": "6f2d1d26c173c910c6b3a8d17e613355d1b949b4a8446601bfc5be58e418413e",
+    "bytes": 5416
+  },
+  "eval/vlm_judge.py": {
+    "group": "metrics",
+    "sha256": "7d08fe8b15b67b5560228a12f57e07ba986c197094400aa9a0a92706ab999669",
+    "bytes": 7072
+  },
+  "eval_endpoint.py": {
+    "group": "metrics",
+    "sha256": "9dbafad741a5f0f48c22ceb5593eaefb5eeb64bba6823992637a20a5cfb87127",
+    "bytes": 4096
+  },
+  "evaluate.py": {
+    "group": "metrics",
+    "sha256": "7499b8d1856e8352cb781eceb4d2903f8d59df219e30b5c0181ec565daadf6f5",
+    "bytes": 11035
+  },
+  "ext_group/README.md": {
+    "group": "baselines",
+    "sha256": "ad0d1218ff2021269a6bab2b07a1289bb920f555ab084544d480850b37f7afea",
+    "bytes": 12835
+  },
+  "ext_group/common.py": {
+    "group": "ext_group",
+    "sha256": "05a2d34f3788795de5320399e40877337d9075d870acd4340d10edf72e8f6008",
+    "bytes": 8459
+  },
+  "ext_group/run_edicho_bench.py": {
+    "group": "baselines",
+    "sha256": "0d1cc1c5b141da46f3c32425755358d6af1efd36fe2d244c0e35e1732581f350",
+    "bytes": 10785
+  },
+  "ext_group/run_groupediting_bench.py": {
+    "group": "baselines",
+    "sha256": "9bfa18f2d3859e295242b58a71636e5632c3560168ab316af132b6a155548ce4",
+    "bytes": 15912
+  },
+  "ext_group/run_maf_bench.py": {
+    "group": "baselines",
+    "sha256": "eb7de835681a1a12ef95e7912b54e5a591233887b8852985c456f4974e046706",
+    "bytes": 15197
+  },
+  "gs/corr.py": {
+    "group": "model",
+    "sha256": "504e14b9c6d5b48e067489954bd2e75db5506d2971cd5c4eec111db3db9c780b",
+    "bytes": 2742
+  },
+  "gs/klein.py": {
+    "group": "model",
+    "sha256": "f7178458895809799a39aa7150b71c8cebbb1efeb1cfa00c6ab0d79dc8bfb579",
+    "bytes": 7321
+  },
+  "gs/percep.py": {
+    "group": "model",
+    "sha256": "3c8dc2dbfc4e9970ca63371b1c64fdadae5f26bd5f6cd17b0ab699d1f46df77c",
+    "bytes": 15072
+  },
+  "gs/sampler.py": {
+    "group": "model",
+    "sha256": "b9b46797ac9666875982eb0b414522bc5843e68d678d5230c31448263e938a7b",
+    "bytes": 10942
+  },
+  "gs/shared_attn.py": {
+    "group": "model",
+    "sha256": "a9097fd1b9c400151020555d42725ceef3e6f8c60228d65f0c0e225fb3e9e465",
+    "bytes": 3677
+  },
+  "paper/compute_common_metrics_v2.py": {
+    "group": "metrics",
+    "sha256": "7b431ff009d81b3dda9d63a88df47756c46cd6b94de2821d1dc87e9b26752f18",
+    "bytes": 12144
+  },
+  "prepare_data.py": {
+    "group": "data",
+    "sha256": "952107faf6948ae2a9d116df68ab3e75c9af71b7037df6d270f99024c59b6e5a",
+    "bytes": 6405
+  },
+  "report/metric_audit_20261115/common.py": {
+    "group": "metrics",
+    "sha256": "b5b67f5107c48a55c739a90fadb54065e21acbd53592201f434b916607321dd9",
+    "bytes": 3718
+  },
+  "report/metric_audit_20261115/endpoints.py": {
+    "group": "metrics",
+    "sha256": "f4147b13305d5c9d345a0bbfc6ef304cded5e686988cc8a1910880c9bd6ce445",
+    "bytes": 3983
+  },
+  "report/user_study/build_2afc.py": {
+    "group": "report",
+    "sha256": "a003954ff5d8e643aa9ec3a4704ff49104a7f15e226cbfdf724a9b463707fa60",
+    "bytes": 8512
+  },
+  "report/user_study/template_2afc.html": {
+    "group": "report",
+    "sha256": "c8013eed21afe67e2dcbe6bd9c93a7f491cac42e12578bcacb2d9f4318c96afd",
+    "bytes": 11445
+  },
+  "requirements-eval.txt": {
+    "group": "setup",
+    "sha256": "3d221bbf0bac8d33be1840e89f1113b76e89ccef3cca5a4f0112391dfde80b8a",
+    "bytes": 101
+  },
+  "requirements.txt": {
+    "group": "setup",
+    "sha256": "2b63ed642c81eced01e82f29f6112e318572a278fb2c7b8f348b079abf28e232",
+    "bytes": 368
+  },
+  "run_bench.py": {
+    "group": "infer",
+    "sha256": "8d37a06daeb0cbb710080818ed7f9763d484e5df64e30b592e77171d96af3b97",
+    "bytes": 7902
+  },
+  "run_cat.py": {
+    "group": "infer",
+    "sha256": "4c7c408b4d4e3ed0c4adb6f27522e8955502323007f5bc1782d121573e156d5f",
+    "bytes": 17056
+  },
+  "run_external.py": {
+    "group": "baselines",
+    "sha256": "fc3d09d474b3fb1904832fb113dda58d7fe967210be03e000bcacd841ed2a155",
+    "bytes": 14439
+  },
+  "runs/dir_bench_v6.sh": {
+    "group": "eval_run",
+    "sha256": "aee627b97bb5b32aebc64d65e7cafdb9c50aaba43f64b15c1a0c328559caf7d0",
+    "bytes": 1642
+  },
+  "runs/endpoint_v6.sh": {
+    "group": "eval_run",
+    "sha256": "8b1353a7de0e171d44b749b8ce11c3851f9dac6c559c674ccfd7ec4c83a6a6d3",
+    "bytes": 407
+  },
+  "runs/gpu_guard.sh": {
+    "group": "train",
+    "sha256": "06059df9029cbe9037c8a7d3979d854e88511444f218a17256c57aa7b637d833",
+    "bytes": 523
+  },
+  "runs/real_eval_v6.sh": {
+    "group": "eval_run",
+    "sha256": "08a2a6c4a9c09f8f89a80c7d60ccd3268b1d7851b8032d49cae0320afdfc37ac",
+    "bytes": 2181
+  },
+  "runs/student_v6/FLUX-LICENSE.md": {
+    "group": "runs",
+    "sha256": "468d9f4332c0c895e9132c035982a40a12750092603a2e910913cb49aa887d3b",
+    "bytes": 18158
+  },
+  "runs/student_v6/NOTICE.txt": {
+    "group": "runs",
+    "sha256": "244061f19c7af858dea6a9fdd3415bc6f23559d029d686aa41bb85034a54f7ae",
+    "bytes": 623
+  },
+  "runs/student_v6/ckpt_3000.pt": {
+    "group": "checkpoint",
+    "sha256": "9866c8cd1e75cc1fc07ad24442d6288a06d1484334a8ccebb13da89cd0e8d821",
+    "bytes": 357196746
+  },
+  "runs/student_v6/config.json": {
+    "group": "train",
+    "sha256": "bb2f0dda74b85029d44f188fc179dffb1a469b2dcf9e2c1cf272f2b5ab2d480c",
+    "bytes": 769
+  },
+  "runs/train_v6.sh": {
+    "group": "train",
+    "sha256": "6e19bbccceac08caa5fdcc52d26fdd72048d153aad8a461538779581f2643f37",
+    "bytes": 2050
+  },
+  "runs/v6_own192.sh": {
+    "group": "eval_run",
+    "sha256": "9f7d8a45ba59ced9db55e1aef6b57f0fca686577fa337662986f6c18f1d7ebd8",
+    "bytes": 2692
+  },
+  "synth/eval_student_gso.py": {
+    "group": "infer",
+    "sha256": "c0f8c66c367626a9a05a6a1b1ddc66d61a9a770a3a33ec8dfabcc4fb36a001aa",
+    "bytes": 28794
+  },
+  "synth/filter_teacher.py": {
+    "group": "data",
+    "sha256": "bb4c5804e87ac20e09945146d0ba3701fda5bc75664911622468771f98049300",
+    "bytes": 3393
+  },
+  "synth/gen_teacher.py": {
+    "group": "data",
+    "sha256": "99eeaae9f8a6c8492b51023ff240a4cb901986097402e2094237e76c560f33d6",
+    "bytes": 12962
+  },
+  "synth/get_gso.py": {
+    "group": "data",
+    "sha256": "fd3d6be04dbfee7a6543281a140e57ef156378bc5c878e9bed8a3b23a52435b4",
+    "bytes": 2139
+  },
+  "synth/prep_matches.py": {
+    "group": "data",
+    "sha256": "9a092220b0918c21b49b2cddea39191cfed1de3b94b05f1464e57dcf064aff4e",
+    "bytes": 1118
+  },
+  "synth/prep_render_matches.py": {
+    "group": "data",
+    "sha256": "6cdef8b6c01fd82c7f26aeef5d40781f0050f89275c89b2541f3c9c610fd7869",
+    "bytes": 3703
+  },
+  "synth/prepare_train.py": {
+    "group": "data",
+    "sha256": "22528877a70520f1292913ae468c947973bf6b9a510acbf25b4effacbe3da0fb",
+    "bytes": 6741
+  },
+  "synth/process_parser.py": {
+    "group": "parser",
+    "sha256": "146643368961328fbd883dd59dee1e9571341ef8b25ce261b836d4515c476dda",
+    "bytes": 12678
+  },
+  "synth/regen_binary.py": {
+    "group": "data",
+    "sha256": "fbd01394e5a090602b6ee60a4f3c4a21e23573143ea18071a6cc9895b588b962",
+    "bytes": 5522
+  },
+  "synth/render/README.md": {
+    "group": "data",
+    "sha256": "9d5fd7faee26309843ad6c515ad24f40f1aa101bb3676d2aa4205f79cec1ef7d",
+    "bytes": 35676
+  },
+  "synth/render/bench_config.json": {
+    "group": "data",
+    "sha256": "5f958e16d165f3c66f52d19dadc348174a6e510426955500c0e364d497b4bd90",
+    "bytes": 15060
+  },
+  "synth/render/bench_ho_config.json": {
+    "group": "data",
+    "sha256": "4f052432a2d4b52c63943ed89f463b5201f2148479bed2bb455dd4b4584c9ddd",
+    "bytes": 5051
+  },
+  "synth/render/bench_ms_config.json": {
+    "group": "data",
+    "sha256": "d08193163b811df5a84781b270b7664347277fc6fab6502d1b3e479a9ebc925f",
+    "bytes": 6200
+  },
+  "synth/render/check_nonlinear.py": {
+    "group": "synth",
+    "sha256": "05666216612387ef6e860b80a7623db7986537840aec5f94cf61d821d746f476",
+    "bytes": 10916
+  },
+  "synth/render/check_pilot.py": {
+    "group": "synth",
+    "sha256": "74651f156fa0a786c96d055c5dc73cd6b132eab430286b5e13d35e4a658cd57d",
+    "bytes": 14281
+  },
+  "synth/render/contact_sheet.py": {
+    "group": "synth",
+    "sha256": "3ff2e934fc8cb4742b5019f3547c57914425898a2c9f24253fc9419fe774f61c",
+    "bytes": 4484
+  },
+  "synth/render/cpumon.py": {
+    "group": "synth",
+    "sha256": "6d0d33d6325d133aaf2efabe3209edab3b8fe83eb4bca9e29c4ed5ff416238d0",
+    "bytes": 2826
+  },
+  "synth/render/fetch_hdri.py": {
+    "group": "data",
+    "sha256": "6e3dc40bf1269a0b314ec57ec6bb0e33bc7b824623b9fcdf811dc17e5f244a90",
+    "bytes": 2742
+  },
+  "synth/render/pilot_config.json": {
+    "group": "synth",
+    "sha256": "6d94acd7effbdeb4f494b4c0d93f446414ebc76364f60e6b6232d601e4369922",
+    "bytes": 914
+  },
+  "synth/render/render_group.py": {
+    "group": "data",
+    "sha256": "69b4b62bbebbace4201beeac68bc7d8b25252b080dba10bb89eba68403ad2665",
+    "bytes": 98721
+  },
+  "synth/render/run_pilot.py": {
+    "group": "synth",
+    "sha256": "81ee0a74c4efb6fbf39dad3ea0c895d297bb77a7d50dcc73a9149ae19b606c29",
+    "bytes": 7042
+  },
+  "synth/render/test_field_consistency.py": {
+    "group": "synth",
+    "sha256": "9337f3dd45b519c63eaa3b4f95faf76263a564dd249dad377b8fb8b4201cadb8",
+    "bytes": 6141
+  },
+  "synth/render/train_config.json": {
+    "group": "data",
+    "sha256": "300f19a774dbd130a09bc494db6daf009ce66c3a8e109c042f187edc4e44d9df",
+    "bytes": 29410
+  },
+  "synth/render_cases.py": {
+    "group": "data",
+    "sha256": "f90c614a3be3d5f88d3607fa855a737675cc448543f962042148c43b3f3d4b08",
+    "bytes": 5694
+  },
+  "synth/student.py": {
+    "group": "model",
+    "sha256": "108e7bd2081755799979d19032c042accb76bb9b1d2716e4d665352a12ce9e92",
+    "bytes": 7585
+  },
+  "synth/train_student.py": {
+    "group": "train",
+    "sha256": "3e41d41090f4878804499f3e0fc8bcd8a5b9e5b0cc8323b0b7bf97cc3eeff40f",
+    "bytes": 30061
+  }
+}
